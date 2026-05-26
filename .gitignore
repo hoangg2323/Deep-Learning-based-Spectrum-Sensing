@@ -1,0 +1,19 @@
+
+__pycache__/
+*.pyc
+*.pth
+.venv/
+
+# Generated MATLAB data and trained checkpoints
+MATLAB/dataset/
+MATLAB/roc_conditions/
+MATLAB/matlab_log.txt
+MATLAB/matlab_err.txt
+Python/*.mdl
+
+# Generated numerical output; keep PNG report figures visible in the repository
+results/*.json
+results/*.csv
+
+# Reference paper is not redistributed with the source repository
+Spectrum Sensing for Cognitive Radio Based on Feature Extraction and Deep Learning.pdf
